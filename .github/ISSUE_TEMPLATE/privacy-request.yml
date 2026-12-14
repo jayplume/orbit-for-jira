@@ -1,0 +1,23 @@
+name: Privacy request
+description: Ask about, correct or delete personal information Orbit handles. Do not include personal details.
+title: "Privacy request"
+labels: [privacy]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is **public**. Do not include your name, email address, account ID, site address or any other personal details.
+        We will reply here with a private way to continue, and we complete requests within one month.
+        Tip: your Jira site administrator can view and delete Orbit data in your site straight away, or uninstall Orbit.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of request
+      options:
+        - Access a copy of my information
+        - Correct my information
+        - Delete my information
+        - Object to or restrict processing
+        - A question about the Privacy Policy
+    validations:
+      required: true

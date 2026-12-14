@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Orbit for Jira</title>
+  <meta name="description" content="Get help with Orbit for Jira: common fixes, questions, privacy requests and security reports.">
+  <link rel="icon" href="../assets/orbit-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="../"><img src="../assets/orbit-icon.svg" alt="" width="28" height="28">Orbit <small>for Jira</small></a>
+      <nav class="site" aria-label="Site">
+        <ul>
+          <li><a href="../">Overview</a></li>
+          <li><a href="../privacy/">Privacy</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../support/" aria-current="page">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="inner">
+      <p class="eyebrow">Help</p>
+      <h1>Support</h1>
+      <p class="lede">Most questions are answered by the fixes below. If yours is not, open a support request and we will help.</p>
+    </div>
+  </section>
+
+  <main class="layout" id="content">
+    <aside class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#contact">Contact us</a></li>
+        <li><a href="#fixes">Common fixes</a></li>
+        <li><a href="#privacy">Privacy requests</a></li>
+        <li><a href="#security">Security reports</a></li>
+        <li><a href="#uninstall">Uninstalling</a></li>
+      </ol>
+    </aside>
+
+    <article>
+      <h2 id="contact">Contact us</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Ask a question or report a problem</h3>
+          <p>Open a support request on GitHub. Tell us what you did, what you expected and what happened, and include screenshots if you can.</p>
+          <a class="button" href="https://github.com/jayplume/orbit-for-jira/issues/new/choose">Open a support request</a>
+        </div>
+        <div class="card">
+          <h3>Privacy request</h3>
+          <p>Ask about, correct or delete personal information. Do not include personal details in the request.</p>
+          <a class="button secondary" href="#privacy">How it works</a>
+        </div>
+        <div class="card">
+          <h3>Security report</h3>
+          <p>Report a vulnerability privately. Only the developer can see these reports.</p>
+          <a class="button secondary" href="#security">Report privately</a>
+        </div>
+      </div>
+      <p class="muted">Support requests on GitHub are public, so please do not include personal or confidential information in them. We aim to reply within a few working days. Orbit is free and has no formal service level.</p>
+
+      <h2 id="fixes">Common fixes</h2>
+
+      <h3>Where do I find Orbit?</h3>
+      <ul>
+        <li><strong>In a project:</strong> open the project and choose <strong>Orbit</strong> in the project sidebar (it may be under <strong>Apps</strong>).</li>
+        <li><strong>Across the site:</strong> open <strong>Apps</strong> in Jira's top navigation and choose <strong>Orbit</strong>.</li>
+        <li><strong>On a work item:</strong> open the work item, select the <strong>View app actions</strong> button under its title, then choose <strong>Orbit crew</strong>.</li>
+      </ul>
+
+      <h3>Orbit asks me to "Allow access"</h3>
+      <p>The first time you use Orbit, Jira asks you to let it act on your behalf, for example to create work items you approve. Select <strong>Allow access</strong> and continue. Orbit can only do what your own Jira permissions allow.</p>
+
+      <h3>Who can install Orbit?</h3>
+      <p>A Jira site administrator. Open the installation link, choose the site, review the permissions and confirm. After that, anyone with access to a project can use Orbit there.</p>
+
+      <h3>The top bar says "Rules engine" instead of AI</h3>
+      <p>Orbit falls back to its built-in rules engine when AI is turned off or Atlassian's AI service is unavailable. A Jira administrator can check the engine in Orbit's settings. Plans and deliverables still work, but they are simpler.</p>
+
+      <h3>I don't see the Orbit agents in Rovo</h3>
+      <p>Rovo must be turned on for your site. Open Rovo chat, browse agents and search for <strong>Orbit Lead</strong>, <strong>Vera</strong>, <strong>Nova</strong> or <strong>Quill</strong>. Newly installed agents can take a few minutes to appear.</p>
+
+      <h3>My MCP client does not list Orbit's tools</h3>
+      <p>Connect your client to Atlassian's MCP server and sign in to the site where Orbit is installed. An administrator may first need to allow Orbit's MCP tools in Atlassian Administration.</p>
+
+      <h3>Something failed while creating work items</h3>
+      <p>Large plans are created in batches. If Orbit stops early, select <strong>Create</strong> again. It continues where it stopped and does not create duplicates.</p>
+
+      <h2 id="privacy">Privacy requests</h2>
+      <p>To ask about, correct or delete personal information that Orbit handles:</p>
+      <ol>
+        <li><a href="https://github.com/jayplume/orbit-for-jira/issues/new?template=privacy-request.yml">Open a privacy request</a>. Do not include personal details: say only what kind of request it is.</li>
+        <li>We reply on the issue with a private way to continue.</li>
+        <li>We complete requests within one month.</li>
+      </ol>
+      <p>Orbit's data lives in your organisation's Jira site, and we cannot read it. Your Jira administrator can view and delete Orbit data straight away, or uninstall Orbit. The <a href="../privacy/">Privacy Policy</a> has the details.</p>
+
+      <h2 id="security">Security reports</h2>
+      <p>Please report vulnerabilities privately through GitHub's <a href="https://github.com/jayplume/orbit-for-jira/security/advisories/new">private vulnerability reporting</a>. Do not open a public issue. Include the steps to reproduce the problem and its likely impact. We will acknowledge your report, keep you updated and credit you if you would like.</p>
+
+      <h2 id="uninstall">Uninstalling</h2>
+      <p>A site administrator can uninstall Orbit in <strong>Atlassian Administration</strong>, under <strong>Apps</strong>, or in Jira under <strong>Apps &gt; Manage your apps</strong>. Orbit's stored data is then deleted, as the <a href="../privacy/#retention">Privacy Policy</a> explains. Work items and comments that Orbit created stay in Jira.</p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <span>Orbit for Jira · An independent app built on Atlassian Forge. Not affiliated with or endorsed by Atlassian.</span>
+      <span><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../support/">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>

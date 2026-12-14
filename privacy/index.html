@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Orbit for Jira</title>
+  <meta name="description" content="How Orbit for Jira handles information: what it reads, stores and sends, where it is kept, how long, and your choices.">
+  <link rel="icon" href="../assets/orbit-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="../"><img src="../assets/orbit-icon.svg" alt="" width="28" height="28">Orbit <small>for Jira</small></a>
+      <nav class="site" aria-label="Site">
+        <ul>
+          <li><a href="../">Overview</a></li>
+          <li><a href="../privacy/" aria-current="page">Privacy</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../support/">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="inner">
+      <p class="eyebrow">Legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="lede">What Orbit reads, stores and sends, where that information lives, how long it is kept, and the choices you have.</p>
+      <p class="meta">Effective 14 December 2026 · Last updated 14 December 2026</p>
+    </div>
+  </section>
+
+  <main class="layout" id="content">
+    <aside class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#how">How Orbit works</a></li>
+        <li><a href="#information">Information Orbit handles</a></li>
+        <li><a href="#ai">AI processing</a></li>
+        <li><a href="#developer">What we receive</a></li>
+        <li><a href="#use">How information is used</a></li>
+        <li><a href="#legal-bases">Legal bases</a></li>
+        <li><a href="#where">Where data is kept</a></li>
+        <li><a href="#sharing">Sharing</a></li>
+        <li><a href="#retention">Retention and deletion</a></li>
+        <li><a href="#accounts">Closed Atlassian accounts</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </aside>
+
+    <article>
+      <section class="summary" aria-labelledby="glance">
+        <h2 id="glance">At a glance</h2>
+        <ul>
+          <li>Orbit runs entirely on Atlassian's cloud. It has no servers of its own and sends no data outside Atlassian.</li>
+          <li>Orbit keeps its data in your Jira site's Forge storage, which Atlassian hosts. We, the developer, cannot read it.</li>
+          <li>AI features use large language models hosted by Atlassian. Nothing an AI teammate writes is posted to Jira until a person approves it.</li>
+          <li>We do not sell data, show ads, use cookies or trackers, or use your data to train AI models.</li>
+          <li>Uninstalling Orbit deletes its data. Closed Atlassian accounts are erased from Orbit's records after Atlassian's weekly report.</li>
+        </ul>
+      </section>
+
+      <h2 id="who">1. Who we are and what this policy covers</h2>
+      <p>Orbit is an app for Jira Cloud, built on Atlassian Forge, that lets teams add AI teammates to Jira projects. This policy explains how Orbit handles information when it is installed on a Jira site and used through Jira, Rovo or an MCP client.</p>
+      <p>In this policy, "Orbit", "we" and "us" mean the independent developer who builds and operates Orbit, shown as the app owner on Orbit's Atlassian installation page. "You" means a person who uses Orbit. "Your organisation" means the Atlassian customer whose Jira site Orbit is installed on.</p>
+      <p>This policy covers Orbit only. Jira, Rovo and other Atlassian products are covered by <a href="https://www.atlassian.com/legal/privacy-policy">Atlassian's Privacy Policy</a>.</p>
+
+      <h2 id="how">2. How Orbit works</h2>
+      <p>Orbit is a Forge app. Its code runs in Atlassian's cloud, its data is kept in Atlassian-hosted storage that belongs to your Jira site, and its AI requests go to models that Atlassian hosts. Orbit's manifest declares no external network access, so the app cannot call servers outside Atlassian. Because of this, Orbit is eligible for Atlassian's "Runs on Atlassian" programme.</p>
+      <p>Orbit checks every request against the requesting person's Jira permissions before it reads or changes project data. Settings that affect the whole site can only be changed by a Jira administrator.</p>
+
+      <h2 id="information">3. Information Orbit handles</h2>
+
+      <h3 id="reads">3.1 Jira information Orbit reads</h3>
+      <p>To do its work, Orbit reads from Jira:</p>
+      <ul>
+        <li>Projects you can access: key, name and avatar.</li>
+        <li>Work items: key, summary, description, type, status, priority, labels, parent, assignee (account ID, display name and avatar), last update time and the five most recent comments (with their authors' display names).</li>
+        <li>People who can be assigned work in a project: Atlassian account ID, display name and avatar address.</li>
+        <li>Basic site information, such as your site's address.</li>
+      </ul>
+      <p>Orbit only shows you project information that your Jira permissions allow you to see.</p>
+
+      <h3 id="stores">3.2 Information Orbit stores</h3>
+      <p>Orbit stores the following in your Jira site's Forge storage:</p>
+      <table>
+        <thead><tr><th scope="col">What</th><th scope="col">Details</th></tr></thead>
+        <tbody>
+          <tr><td>Briefs and plans</td><td>The brief you write, and the plan drafted from it: tasks, goals, risks and open questions.</td></tr>
+          <tr><td>Project notes</td><td>Goals, decisions, constraints, risks and questions your team saves (up to 60 per project).</td></tr>
+          <tr><td>Conversations with Orbit Lead</td><td>The latest 60 messages per project.</td></tr>
+          <tr><td>Crews</td><td>Which AI teammates fill which seats. For people added to a crew: their account ID, display name and avatar address.</td></tr>
+          <tr><td>AI teammate profiles</td><td>Profiles created or imported in Orbit Studio, with their version history.</td></tr>
+          <tr><td>AI teammate work</td><td>Each deliverable, the context it used, the review decision and any feedback.</td></tr>
+          <tr><td>Orbit Score</td><td>Review outcome counts for each AI teammate. Orbit Score rates AI teammates, not people.</td></tr>
+          <tr><td>Activity and notifications</td><td>The latest 200 activity entries and 40 notifications per project. Activity entries record the account ID of the person who acted. They do not record names.</td></tr>
+          <tr><td>Background jobs</td><td>The request a job was created from, such as a brief, and its status.</td></tr>
+          <tr><td>Settings</td><td>Choices made by a Jira administrator, such as whether AI is used.</td></tr>
+          <tr><td>Privacy records</td><td>A list of the account IDs Orbit stores and when each was last refreshed (see <a href="#accounts">section 11</a>).</td></tr>
+        </tbody>
+      </table>
+      <p>Orbit records account IDs to show who did what: who created a plan, hired or assigned a teammate, requested or reviewed work, or created an AI teammate profile. Orbit does not store email addresses.</p>
+
+      <h3 id="writes">3.3 Information Orbit adds to Jira</h3>
+      <p>Orbit changes Jira only when a person asks it to:</p>
+      <ul>
+        <li>It creates work items from an approved plan, as the person who approved it.</li>
+        <li>It posts approved deliverables as comments from the Orbit app user. Each comment names the AI teammate and the person who approved it.</li>
+        <li>It moves work items between statuses when asked, and keeps a small Orbit marker on work items it manages.</li>
+      </ul>
+      <p>What Orbit adds to Jira becomes part of your organisation's Jira data. It is not removed when Orbit is uninstalled.</p>
+
+      <h3 id="rovo">3.4 Rovo agents and MCP tools</h3>
+      <p>Orbit adds agents (Orbit Lead, Vera, Nova and Quill), skills and actions to Rovo, and offers the same actions as tools through Atlassian's MCP server. When you use them, Rovo or your MCP client sends Orbit the inputs for the action, such as a work item key, and Orbit returns the result. Orbit processes these requests in the same way and with the same permission checks as requests from the Orbit app. Atlassian handles your Rovo conversations, and Atlassian and your MCP client's provider handle the connection between them, under their own policies.</p>
+
+      <h2 id="ai">4. AI processing</h2>
+      <p>When Orbit's AI engine is on, Orbit sends the text a task needs to large language models hosted by Atlassian through Forge LLMs. That text can include a brief, work item details and comments, project notes and crew information (including the names of people in the crew). The models are Anthropic Claude models offered by Atlassian.</p>
+      <ul>
+        <li>Atlassian checks these requests with the same moderation it uses for its own AI features. It reports token counts back to Orbit, and Orbit stores those counts with plans and deliverables.</li>
+        <li>Atlassian handles these requests under its terms for Forge LLMs. Orbit sends AI requests nowhere else.</li>
+        <li>We do not use your data to train AI models.</li>
+        <li>AI teammates cannot change Jira on their own. A person reviews each deliverable and decides whether to post it.</li>
+        <li>If the AI engine is off or unavailable, Orbit uses a built-in rules engine that runs inside the app and sends nothing to a model.</li>
+      </ul>
+      <p>AI output can be wrong. Treat it as a draft to check, not as a decision.</p>
+
+      <h2 id="developer">5. Information we, the developer, receive</h2>
+      <p>Because Orbit runs on Atlassian, we do not receive your Jira content or the data Orbit stores. Atlassian's developer console gives us:</p>
+      <ul>
+        <li><strong>Installation details:</strong> an identifier for each site where Orbit is installed, the Atlassian product, the app version, edition and environment.</li>
+        <li><strong>Usage and performance metrics:</strong> totals such as function invocations, errors, response times, and Forge LLM usage and charges.</li>
+        <li><strong>App logs, where Atlassian makes them available:</strong> Orbit does not log work item content or personal data. Error records created by the platform can include technical details, such as an error message.</li>
+        <li><strong>These pages:</strong> this website is hosted on GitHub Pages. GitHub may record technical information, such as IP addresses, to run and protect its service. We do not add cookies or analytics to these pages.</li>
+        <li><strong>What you send us:</strong> for example, a support request on GitHub. GitHub issues are public and are covered by <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>. Please do not include personal or confidential information in them.</li>
+      </ul>
+      <h3 id="never">What we never do</h3>
+      <ul>
+        <li>Sell, rent or trade personal data.</li>
+        <li>Show advertising, or use your data for marketing.</li>
+        <li>Put cookies, analytics or tracking scripts in Orbit or on these pages.</li>
+        <li>Send data to servers outside Atlassian.</li>
+        <li>Make automated decisions about people that have legal or similarly significant effects.</li>
+      </ul>
+
+      <h2 id="use">6. How information is used</h2>
+      <ul>
+        <li>To provide Orbit's features: planning, crews, AI teammate work, review and posting to Jira.</li>
+        <li>To keep information secure and to respect Jira permissions.</li>
+        <li>To meet our privacy obligations, including Atlassian's personal data reporting.</li>
+        <li>To answer support requests.</li>
+        <li>To keep Orbit reliable and to improve it, using totals and error records rather than your content.</li>
+        <li>To comply with the law.</li>
+      </ul>
+
+      <h2 id="legal-bases">7. Legal bases (EEA and UK)</h2>
+      <p>Where the GDPR or UK GDPR applies, Orbit processes information to provide the service your organisation chose to install. That is necessary for our agreement with your organisation or is in its legitimate interest and ours. We handle support requests in our legitimate interest in helping you, and we keep records where the law requires it. Your organisation decides what information its people put into Jira and Orbit.</p>
+
+      <h2 id="where">8. Where data is kept</h2>
+      <p>Orbit's data is stored and processed in Atlassian's cloud infrastructure. Forge-hosted storage follows your Jira site's data residency: it is kept in the same location as your site and moves with it if an administrator changes that location. Atlassian encrypts stored data. Where data crosses borders inside Atlassian's infrastructure, Atlassian's own transfer safeguards apply.</p>
+
+      <h2 id="sharing">9. Sharing</h2>
+      <p>We share information only:</p>
+      <ul>
+        <li><strong>With Atlassian,</strong> which hosts and runs Orbit and provides its storage, logs and AI models under its own terms and privacy policy.</li>
+        <li><strong>When the law requires it,</strong> or to protect the rights, property or safety of people.</li>
+        <li><strong>If Orbit is transferred,</strong> for example in a sale or merger. You would be told, and this policy would continue to protect your information.</li>
+      </ul>
+      <p>Inside your organisation, Orbit shows information to people according to their Jira permissions. For example, people who can browse a project can see its crew, plans and deliverables. AI teammate profiles marked private are visible only to the person who created them.</p>
+
+      <h2 id="retention">10. Retention and deletion</h2>
+      <ul>
+        <li>Orbit keeps its data in your site until it is deleted in Orbit or Orbit is uninstalled.</li>
+        <li>Some data is trimmed automatically. Orbit keeps only the latest 60 Orbit Lead messages, 60 notes, 200 activity entries and 40 notifications per project.</li>
+        <li>In Orbit you can discard plans, clear the Orbit Lead conversation and remove notes. You can also remove people and seats from a crew, and delete AI teammate profiles you created.</li>
+        <li>When Orbit is uninstalled, Atlassian deletes its Forge storage. Atlassian first keeps the data for a short period (currently 28 days) so an administrator can ask for it back, then deletes it, as described in Atlassian's Forge documentation.</li>
+        <li>Work items and comments Orbit created stay in Jira until your organisation deletes them.</li>
+        <li>We keep support requests only as long as we need them to help you and to keep a record.</li>
+      </ul>
+
+      <h2 id="accounts">11. Closed Atlassian accounts and personal data reporting</h2>
+      <p>Orbit follows Atlassian's user privacy guidelines for apps. Once a week, Orbit reports the account IDs it stores to Atlassian's personal data reporting API.</p>
+      <ul>
+        <li>When Atlassian reports an account as closed, Orbit replaces that account ID with an anonymous value everywhere it is stored. It also removes the person's name and avatar address.</li>
+        <li>When Atlassian reports that an account's details changed, Orbit updates the display name it keeps for that person.</li>
+      </ul>
+
+      <h2 id="rights">12. Your rights and choices</h2>
+      <p>Depending on where you live, for example in the European Economic Area, the United Kingdom or some US states, you may have the right to access, correct or delete your personal information. You may also have the right to restrict or object to its use, to receive a copy of it, and to complain to a data protection authority.</p>
+      <p>Orbit's data lives in your organisation's Jira site, and we cannot read it. The quickest way to use these rights is usually through your organisation's Jira administrator, who can view and delete Orbit data or uninstall Orbit. You can also contact us (see <a href="#contact">section 16</a>). We will reply within one month. For data in your site, we may need to work with your administrator. For information you sent us directly, we will act on your request ourselves.</p>
+
+      <h2 id="security">13. Security</h2>
+      <p>Forge keeps each app isolated, limits it to the permissions in its manifest and encrypts its stored data. Orbit adds these protections:</p>
+      <ul>
+        <li><strong>Least privilege:</strong> Orbit asks only for <code>read:jira-work</code>, <code>write:jira-work</code>, <code>read:jira-user</code>, <code>storage:app</code> and <code>report:personal-data</code>.</li>
+        <li><strong>Permission checks:</strong> every request is checked against the requesting person's Jira permissions, and site-wide settings require a Jira administrator.</li>
+        <li><strong>Human approval:</strong> nothing an AI teammate writes reaches Jira without a person's approval.</li>
+        <li><strong>Safe imports:</strong> instructions imported from SKILL.md files or pasted profiles are checked for prompt-injection patterns before use.</li>
+        <li><strong>No secrets:</strong> Orbit stores no passwords, API keys or tokens.</li>
+      </ul>
+      <p>To report a security problem, please use the private form on our <a href="../support/#security">support page</a>.</p>
+
+      <h2 id="children">14. Children</h2>
+      <p>Orbit is a workplace tool. It is not directed at children, and it should not be used by anyone under 16.</p>
+
+      <h2 id="changes">15. Changes to this policy</h2>
+      <p>When this policy changes, we will update this page and its date. If a change is significant, we will say so at the top of this page, and in Orbit where practical, before it takes effect. Earlier versions are kept in this site's public history on GitHub.</p>
+
+      <h2 id="contact">16. Contact</h2>
+      <ul>
+        <li><strong>Questions and support:</strong> see the <a href="../support/">support page</a>.</li>
+        <li><strong>Privacy requests:</strong> open an issue titled "Privacy request" from the <a href="../support/#privacy">support page</a>. Do not include personal details in it. We will reply with a private way to continue.</li>
+        <li><strong>Security reports:</strong> use the private form linked on the <a href="../support/#security">support page</a>.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <span>Orbit for Jira · An independent app built on Atlassian Forge. Not affiliated with or endorsed by Atlassian.</span>
+      <span><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../support/">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>

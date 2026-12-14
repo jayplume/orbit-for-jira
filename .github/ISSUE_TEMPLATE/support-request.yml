@@ -1,0 +1,40 @@
+name: Support request
+description: Ask a question or report a problem with Orbit for Jira.
+title: "Support: "
+labels: [support]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for getting in touch. Issues are **public**: please do not include personal or confidential information, work item content or screenshots that show private data.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Orbit project page
+        - Orbit global page
+        - Orbit crew panel on a work item
+        - Rovo agent (Orbit Lead, Vera, Nova or Quill)
+        - MCP client
+        - Installing or permissions
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ...\n2. Select ...\n3. See ..."
+  - type: input
+    id: engine
+    attributes:
+      label: Engine shown in Orbit's top bar
+      placeholder: "For example: Forge LLM, Haiku 5.5 or Rules engine"
